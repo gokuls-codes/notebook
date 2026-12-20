@@ -6,6 +6,14 @@ import path from "path";
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: {
+    proxy: {
+      "/api": {
+        target: "http://localhost:8080",
+        changeOrigin: true,
+      },
+    },
+  },
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: "serve",

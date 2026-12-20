@@ -1,7 +1,7 @@
-import { Button } from "./components/ui/button";
+import { ThemeToggle } from "./components/theme-toggle";
 
 function App() {
-  return <Button>Hello, world!</Button>;
+  return <ThemeToggle />;
 }
 
 export default App;
