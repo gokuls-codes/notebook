@@ -1,4 +1,4 @@
-.PHONY: build-ui build dev-ui dev
+.PHONY: build-ui build dev-ui dev run
 
 build-ui:
 	npm --prefix ui run build
@@ -11,3 +11,6 @@ dev-ui:
 
 dev:
 	go tool air
+
+run: build
+	./notebook
